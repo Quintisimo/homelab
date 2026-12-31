@@ -27,11 +27,6 @@
 		reverse_proxy http://{$LOOPBACK}:8123
 	}
 
-	@gl host gl.{$DOMAIN}
-	handle @gl {
-		reverse_proxy http://{$LOOPBACK}:3001
-	}
-
 	handle {
 		abort
 	}
